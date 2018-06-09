@@ -1,4 +1,4 @@
-![Git flow](/Users/joaosousa/Downloads/Untitled.png)## Branches
+## Branches
 So there are always at least 3 main branches:
 * final/playground
 * final/trunk
@@ -15,3 +15,4 @@ Here, all developers may analise the changes and only when all of them agree the
 * After the conclusion of a big feature (complete layout, etc.) the **feature/trunk** must be merged to the **master** branch where only clean and fully functional states of the app must be present.
 
 Example:
+![Git flow](https://github.com/danimite94/HORUSAI/blob/master/Git%20flow.png)
