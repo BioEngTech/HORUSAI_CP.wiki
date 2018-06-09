@@ -1,4 +1,4 @@
-## Branches
+![Git flow](/Users/joaosousa/Downloads/Untitled.png)## Branches
 So there are always at least 3 main branches:
 * final/playground
 * final/trunk
