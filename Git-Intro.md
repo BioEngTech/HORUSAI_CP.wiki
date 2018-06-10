@@ -21,7 +21,21 @@ Example:
 If sourceTree is used:
 * Checkout in **final/playground** branch and press __pull__
 * Create a branch with the correct name
-* After the changes __commit__ and __push__
+* After the changes __commit__ (with the message FIXES #numero) and __push__
 * Press __merge__ of the new branch to **final/playground**
 * Ensure everything is ok
-* 
+* In github.com, choose the branch **final/playground** and click __pull request__ to **final/trunk**
+* Once the code reviews are accepted, merge the branch and eliminate the branch **issue/"your issue name"**
+
+If command line is your thing:
+* `git clone https://github.com/BioEngTech/HORUSAI.git`
+* `git checkout final/playground`
+* `git branch issue/novo_butao` (just an example)
+* after changes -> `git commit -m "butao associado ao login finalizado FIXES #4"` ; `git push origin HEAD`
+* `git checkout final/playground`
+* `git merge issue/novo_butao`
+* In github.com, choose the branch **final/playground** and click __pull request__ to **final/trunk**
+* Once the code reviews are accepted:
+`git checkout final/trunk
+git merge final/playground`
+* `git branch -d issue/novo_butao ; git push origin HEAD`
