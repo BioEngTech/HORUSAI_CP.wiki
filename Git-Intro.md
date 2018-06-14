@@ -5,7 +5,7 @@ So there are always at least 3 main branches:
 * master
 
 When solving an issue:
-* create a branch with the name **issue/"your issue name"** from the last commit in **final/playground**
+* create a branch with the name **feature/"your issue name"** from the last commit in **final/playground**
 
 * When the issue is solved merge **feature/"your issue name"** into **final/playground** (where others can check it out)
 
