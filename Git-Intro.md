@@ -7,6 +7,8 @@ So there are always at least 3 main branches:
 When solving an issue:
 * create a branch with the name **feature/"your issue name"** from the last commit in **final/playground**
 
+* name your comit in your own branch with the name **feature/"your issue name" or with the name **feature/"#issue_number"**
+
 * When the issue is solved merge **feature/"your issue name"** into **final/playground** (where others can check it out)
 
 * Make a **pull request** to merge the **playground** into **final/trunk**.
