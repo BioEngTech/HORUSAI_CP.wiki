@@ -41,3 +41,6 @@ If command line is your thing:
 `git checkout final/trunk
 git merge final/playground`
 * `git branch -d issue/novo_butao ; git push origin HEAD`
+
+## Git ignore
+To ignore those annoying files go to [ignora essa porra](https://stackoverflow.com/questions/107701/how-can-i-remove-ds-store-files-from-a-git-repository)
