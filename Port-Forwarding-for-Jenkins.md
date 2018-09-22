@@ -26,6 +26,6 @@ In my case it was Fritz!Box 6490 and the steps were
 -> In the ports, put the number in which the jenkins is lauched (in my case it was 9090)
 -> Apply, Save
 
-**Connect** \\
+**Connect** \
 To the other users, go here [what is my ip](https://www.whatismyip.com/) to check for your local IP.
 They only need to connect to "public IP":9090
