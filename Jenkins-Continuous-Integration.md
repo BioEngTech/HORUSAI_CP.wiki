@@ -31,5 +31,5 @@ To the other users, go here [what is my ip](https://www.whatismyip.com/) to chec
 They only need to connect to "public IP":9090
 
 # GitHub Pull Request Builds
-The answer was mainly in [github pull request buils](https://medium.com/@mreigen/integrate-jenkins-builds-into-github-pull-requests-33bc053d6210)
+The answer was mainly in [github pull request buils](https://medium.com/@mreigen/integrate-jenkins-builds-into-github-pull-requests-33bc053d6210)\
 Note that besides this, a new webhook is automatically created in the github where localhost must be changed to the correct IP address.
