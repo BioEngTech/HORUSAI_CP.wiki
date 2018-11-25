@@ -42,5 +42,10 @@ If command line is your thing:
 git merge final/playground`
 * `git branch -d issue/novo_butao ; git push origin HEAD`
 
+# GitHub Pull Request Builds
+The answer was mainly in [github pull request buils](https://medium.com/@mreigen/integrate-jenkins-builds-into-github-pull-requests-33bc053d6210)\
+Note that besides this, a new webhook is automatically created in the github where localhost must be changed to the correct IP address.
+
+
 ## Git ignore
 To ignore those annoying files go to [ignora essa porra](https://stackoverflow.com/questions/107701/how-can-i-remove-ds-store-files-from-a-git-repository)
